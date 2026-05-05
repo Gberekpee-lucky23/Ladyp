@@ -93,7 +93,7 @@ export default function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-12 lg:py-0">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
           {/* Text Column */}
-          <div className="order-2 lg:order-1 py-12">
+          <div className="order-1 lg:order-1 py-12">
             
             <h1
               ref={headlineRef}
@@ -151,7 +151,7 @@ export default function Hero() {
           </div>
 
           {/* Image Column */}
-          <div className="order-1 lg:order-2 relative">
+          <div className="order-2 lg:order-2 relative">
             <div
               ref={imageRef}
               className="relative rounded-2xl overflow-hidden border border-white/10"
