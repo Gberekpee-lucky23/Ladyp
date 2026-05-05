@@ -1,0 +1,7 @@
+[build]
+  base = "/"
+  publish = "dist"  # or "build", "public", etc.
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "18"
