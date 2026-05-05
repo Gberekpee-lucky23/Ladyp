@@ -53,7 +53,7 @@ export default function Navbar() {
           {/* Logo Image */}
           <div className="flex h-14 w-14 items-center justify-center overflow-hidden  p-1.5 transition-colors group-hover:bg-primary/20">
             <img
-              src="public\images\ladyp-logo.png" // Replace with your actual logo path
+              src="\images\ladyp-logo.png" // Replace with your actual logo path
               alt="LadyP Construction Materials"
               className="h-full w-full object-contain"
             />
