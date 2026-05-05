@@ -119,7 +119,7 @@ export default function Hero() {
                 href={getWhatsAppUrl(WHATSAPP_MESSAGES.hero)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 bg-whatsapp-green hover:bg-[#1faa52] text-white px-8 py-3.5 rounded-full font-semibold transition-colors duration-200"
+                className="inline-flex items-center justify-center gap-2 bg-deep-orange hover:bg-[#ae4809] text-white px-8 py-3.5 rounded-full font-semibold transition-colors duration-200"
               >
                 <MessageCircle className="w-5 h-5" />
                 Order on WhatsApp

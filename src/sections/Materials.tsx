@@ -97,7 +97,7 @@ export default function Materials() {
                   href={getWhatsAppUrl(WHATSAPP_MESSAGES.material(material.name))}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-4 flex items-center justify-center gap-2 bg-whatsapp-green hover:bg-[#1faa52] text-white rounded-lg w-full py-2.5 text-sm font-semibold transition-colors duration-200"
+                  className="mt-4 flex items-center justify-center gap-2 bg-deep-orange hover:bg-[#1faa52] text-white rounded-lg w-full py-2.5 text-sm font-semibold transition-colors duration-200"
                 >
                   <MessageCircle className="w-4 h-4" />
                   Order via WhatsApp
